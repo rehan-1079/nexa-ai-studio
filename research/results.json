@@ -1,0 +1,535 @@
+{
+  "seed": 17,
+  "training": 72,
+  "parameters": 5740,
+  "labels": [
+    "capture",
+    "complete",
+    "explain",
+    "help",
+    "list",
+    "summarize"
+  ],
+  "metrics": {
+    "baseline": {
+      "correct": 24,
+      "total": 24,
+      "macro_f1": 1.0,
+      "confusion": [
+        [
+          4,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          4,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          4,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          4,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          4,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          4
+        ]
+      ]
+    },
+    "transformer": {
+      "correct": 24,
+      "total": 24,
+      "macro_f1": 1.0,
+      "confusion": [
+        [
+          4,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          4,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          4,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          4,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          4,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          4
+        ]
+      ]
+    }
+  },
+  "predictions": [
+    {
+      "text": "please save another task",
+      "expected": "capture",
+      "transformer": "capture",
+      "baseline": "capture",
+      "score": 0.9990473983926393
+    },
+    {
+      "text": "start a new todo",
+      "expected": "capture",
+      "transformer": "capture",
+      "baseline": "capture",
+      "score": 0.9966201830921926
+    },
+    {
+      "text": "put a job on my list",
+      "expected": "capture",
+      "transformer": "capture",
+      "baseline": "capture",
+      "score": 0.9995523243915941
+    },
+    {
+      "text": "I want to add an item",
+      "expected": "capture",
+      "transformer": "capture",
+      "baseline": "capture",
+      "score": 0.9887780319899221
+    },
+    {
+      "text": "let me view my tasks",
+      "expected": "list",
+      "transformer": "list",
+      "baseline": "list",
+      "score": 0.9997485113207037
+    },
+    {
+      "text": "show any open items",
+      "expected": "list",
+      "transformer": "list",
+      "baseline": "list",
+      "score": 0.9088745635151579
+    },
+    {
+      "text": "read out my to do list",
+      "expected": "list",
+      "transformer": "list",
+      "baseline": "list",
+      "score": 0.9976386423461647
+    },
+    {
+      "text": "which tasks remain",
+      "expected": "list",
+      "transformer": "list",
+      "baseline": "list",
+      "score": 0.9998172849956068
+    },
+    {
+      "text": "tick a task off",
+      "expected": "complete",
+      "transformer": "complete",
+      "baseline": "complete",
+      "score": 0.9999867331100846
+    },
+    {
+      "text": "I want to mark an item done",
+      "expected": "complete",
+      "transformer": "complete",
+      "baseline": "complete",
+      "score": 0.8658182582273604
+    },
+    {
+      "text": "finish my todo",
+      "expected": "complete",
+      "transformer": "complete",
+      "baseline": "complete",
+      "score": 0.9986179206849147
+    },
+    {
+      "text": "cross off the job",
+      "expected": "complete",
+      "transformer": "complete",
+      "baseline": "complete",
+      "score": 0.9999958672691572
+    },
+    {
+      "text": "please shorten these notes",
+      "expected": "summarize",
+      "transformer": "summarize",
+      "baseline": "summarize",
+      "score": 0.8227018566330587
+    },
+    {
+      "text": "summarize a passage for me",
+      "expected": "summarize",
+      "transformer": "summarize",
+      "baseline": "summarize",
+      "score": 0.6952653290304113
+    },
+    {
+      "text": "give me the key ideas",
+      "expected": "summarize",
+      "transformer": "summarize",
+      "baseline": "summarize",
+      "score": 0.7910198494631794
+    },
+    {
+      "text": "I want a brief summary",
+      "expected": "summarize",
+      "transformer": "summarize",
+      "baseline": "summarize",
+      "score": 0.9844695078039576
+    },
+    {
+      "text": "explain neural networks to me",
+      "expected": "explain",
+      "transformer": "explain",
+      "baseline": "explain",
+      "score": 0.992005032722565
+    },
+    {
+      "text": "define machine learning",
+      "expected": "explain",
+      "transformer": "explain",
+      "baseline": "explain",
+      "score": 0.9999931325135736
+    },
+    {
+      "text": "teach me about speech recognition",
+      "expected": "explain",
+      "transformer": "explain",
+      "baseline": "explain",
+      "score": 0.9999851010763797
+    },
+    {
+      "text": "how does active recall work",
+      "expected": "explain",
+      "transformer": "explain",
+      "baseline": "explain",
+      "score": 0.9997661390380644
+    },
+    {
+      "text": "where can I find instructions",
+      "expected": "help",
+      "transformer": "help",
+      "baseline": "help",
+      "score": 0.9992569985221681
+    },
+    {
+      "text": "which features can I use",
+      "expected": "help",
+      "transformer": "help",
+      "baseline": "help",
+      "score": 0.9999647544049536
+    },
+    {
+      "text": "show me your tools",
+      "expected": "help",
+      "transformer": "help",
+      "baseline": "help",
+      "score": 0.9999956040077426
+    },
+    {
+      "text": "help me get started",
+      "expected": "help",
+      "transformer": "help",
+      "baseline": "help",
+      "score": 0.9999855438331288
+    }
+  ],
+  "challenge_metrics": {
+    "baseline": {
+      "correct": 8,
+      "total": 18,
+      "macro_f1": 0.4539682539682539,
+      "confusion": [
+        [
+          2,
+          0,
+          0,
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          2,
+          0,
+          0,
+          0,
+          1
+        ],
+        [
+          2,
+          0,
+          0,
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          1,
+          1,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          2,
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          1,
+          2
+        ]
+      ]
+    },
+    "transformer": {
+      "correct": 5,
+      "total": 18,
+      "macro_f1": 0.2716931216931217,
+      "confusion": [
+        [
+          1,
+          0,
+          1,
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          1,
+          0,
+          0,
+          0,
+          2
+        ],
+        [
+          1,
+          0,
+          0,
+          1,
+          0,
+          1
+        ],
+        [
+          0,
+          0,
+          1,
+          0,
+          1,
+          1
+        ],
+        [
+          0,
+          0,
+          2,
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          1,
+          2
+        ]
+      ]
+    }
+  },
+  "challenge_predictions": [
+    {
+      "text": "put laundry on the agenda",
+      "expected": "capture",
+      "transformer": "list",
+      "baseline": "capture",
+      "score": 0.5508950544400676
+    },
+    {
+      "text": "jot down a chore",
+      "expected": "capture",
+      "transformer": "explain",
+      "baseline": "capture",
+      "score": 0.5692870492304601
+    },
+    {
+      "text": "remember to collect my parcel",
+      "expected": "capture",
+      "transformer": "capture",
+      "baseline": "list",
+      "score": 0.7086467527524666
+    },
+    {
+      "text": "what is left for today",
+      "expected": "list",
+      "transformer": "explain",
+      "baseline": "explain",
+      "score": 0.9825485503638034
+    },
+    {
+      "text": "read my backlog",
+      "expected": "list",
+      "transformer": "list",
+      "baseline": "list",
+      "score": 0.9997283021795845
+    },
+    {
+      "text": "what is still unfinished",
+      "expected": "list",
+      "transformer": "explain",
+      "baseline": "explain",
+      "score": 0.9777487150940788
+    },
+    {
+      "text": "scratch number four off",
+      "expected": "complete",
+      "transformer": "complete",
+      "baseline": "complete",
+      "score": 0.8640525670053582
+    },
+    {
+      "text": "that errand is finished",
+      "expected": "complete",
+      "transformer": "summarize",
+      "baseline": "complete",
+      "score": 0.9787151337963818
+    },
+    {
+      "text": "close out the second entry",
+      "expected": "complete",
+      "transformer": "summarize",
+      "baseline": "summarize",
+      "score": 0.9405244166955143
+    },
+    {
+      "text": "distill this transcript",
+      "expected": "summarize",
+      "transformer": "summarize",
+      "baseline": "summarize",
+      "score": 0.9989326569626983
+    },
+    {
+      "text": "compress my lecture into highlights",
+      "expected": "summarize",
+      "transformer": "list",
+      "baseline": "list",
+      "score": 0.927187582045182
+    },
+    {
+      "text": "what is the gist of this paragraph",
+      "expected": "summarize",
+      "transformer": "summarize",
+      "baseline": "summarize",
+      "score": 0.8595629021740265
+    },
+    {
+      "text": "break down tokenization",
+      "expected": "explain",
+      "transformer": "summarize",
+      "baseline": "capture",
+      "score": 0.7789197509636817
+    },
+    {
+      "text": "walk me through transformers",
+      "expected": "explain",
+      "transformer": "help",
+      "baseline": "help",
+      "score": 0.9628110519438292
+    },
+    {
+      "text": "why do we need an encoder",
+      "expected": "explain",
+      "transformer": "capture",
+      "baseline": "capture",
+      "score": 0.9447987727038551
+    },
+    {
+      "text": "what are my options here",
+      "expected": "help",
+      "transformer": "list",
+      "baseline": "list",
+      "score": 0.9707573291970764
+    },
+    {
+      "text": "orient me please",
+      "expected": "help",
+      "transformer": "explain",
+      "baseline": "help",
+      "score": 0.8406527140435733
+    },
+    {
+      "text": "is there a manual",
+      "expected": "help",
+      "transformer": "summarize",
+      "baseline": "explain",
+      "score": 0.9814672794615569
+    }
+  ]
+}
